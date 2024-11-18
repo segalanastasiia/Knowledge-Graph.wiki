@@ -27,9 +27,9 @@ This document contains the initial implementation of a Knowledge Graph schema de
 ## **Folder Structure**
 
 - `cypher-scripts/`
-  - `create_schema.cypher`: Defines nodes and relationships.
-  - `insert_data.cypher`: Inserts sample data.
-  - `create_relationships.cypher`: Creates relationships between nodes.
+  - `create_schema.txt`: Defines nodes and relationships.
+  - `insert_data.txt`: Inserts sample data.
+  - `create_relationships.txt`: Creates relationships between nodes.
 
 ---
 
